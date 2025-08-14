@@ -1,0 +1,83 @@
+/* IMPORTED FONTS FROM GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Chelsea+Market&family=Courgette&family=Quicksand:wght@300..700&display=swap');
+
+/* COLOR-SCHEME */
+:root{
+      
+      /* MAIN-COLORS */
+      --bg-color:#fffffe;
+      --Headline:#171717;
+      --para-color:#94a1b2;
+      --btn-color:orange;
+      --btn-txt:#171717;
+       
+      /* Card-color-scheme */
+      --section-bg:#242629;
+      --crd-bg:#16161a;
+      --sub-headline:#94a1b2;
+      --crd-para:#94a1b2;
+
+      /* Icons-colors-scheme */
+      
+       --stroke:#010101;
+       --highlight:#7f5af0;
+       --secondary:#72757e;
+       --tertiary:#2cb67d;
+
+/*=====================================================================================*/
+
+/* FONT-SCHEME FOR WEBSITE  */
+
+      /* MAIN-FONTS */
+      --heading-fnt:"Quicksand", sans-serif ;
+      --sub-heading-fnt:"Chelsea Market", system-ui;
+      --paragraph-fnt: "Courgette", cursive;
+      --btn-fnt:"Chelsea Market", system-ui;
+
+}
+
+html{
+  overflow-x: hidden;
+}
+
+.Slider{
+    position: relative;
+    width:100%;
+    height:auto;
+    margin-bottom:20px;
+}
+.About{
+    position: relative;
+    width:100%;
+    height:auto;
+}
+.Services{
+    position: relative;
+    width:100%;
+    height:auto; 
+}
+.Marque{
+    position: relative;
+    width:100%;
+    height:auto; 
+}
+.Para{
+    position: relative;
+    width:100%;
+    height:auto; 
+}
+.Truck{
+    position: relative;
+    width:100%;
+    height:auto; 
+}
+.FAQ{
+    position: relative;
+    width:100%;
+    height:auto; 
+}
+.Contact{
+    position: relative;
+    width:100%;
+    height:auto; 
+}
